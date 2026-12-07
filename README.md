@@ -4,10 +4,10 @@ Professional woodworking, custom furniture and home interior services in Rawalpi
 
 ## Website URLs
 
-- Configured production / SEO canonical URL: https://yasir-woodcraft-interiors.apnatvkohsar38.workers.dev/
-- GitHub Pages build preview: https://ddhhyassfc-prog.github.io/Yasir-Woodcraft-Interiors/
+- Published website / SEO canonical URL: https://ddhhyassfc-prog.github.io/Yasir-Woodcraft-Interiors/
+- 
 
-The production URL is the canonical address used by the website metadata, structured data, sitemap and robots.txt. Confirm the Cloudflare Worker deployment is current before treating it as the verified live production site.
+GitHub Pages is the currently published website and is the canonical address used by the website metadata, structured data, sitemap and robots.txt.
 
 ## Website features
 
@@ -19,7 +19,7 @@ The production URL is the canonical address used by the website metadata, struct
 
 ## Publishing
 
-The repository is built and published through GitHub Pages from the main branch. The Cloudflare Worker URL is configured as the site's canonical production URL; its deployment status must be verified separately in the Cloudflare dashboard.
+The repository is built and published through GitHub Pages from the main branch.
 
 ## Contact
 
