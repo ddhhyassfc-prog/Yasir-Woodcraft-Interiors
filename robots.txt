@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://yasir-woodcraft-interiors.apnatvkohsar38.workers.dev/sitemap.xml
+Sitemap: https://ddhhyassfc-prog.github.io/Yasir-Woodcraft-Interiors/sitemap.xml
