@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
-Sitemap: https://yasir-woodcraft-interiors.apnatvkohsar38.workers.dev/sitemap.xml
+
+Sitemap: https://yasir-woodcraft-interiors.apnatvkohsar38.workers.dev/sitemap-2.xml
